@@ -1,5 +1,5 @@
 {
-  "name": "swoft/http-message",
+  "name": "seagm-swoft/http-message",
   "type": "library",
   "version": "v2.0.11",
   "keywords": [
@@ -17,7 +17,7 @@
     "psr/http-message": "^1.0",
     "psr/http-server-handler": "^1.0",
     "psr/http-server-middleware": "^1.0",
-    "swoft/stdlib": "~2.0.0"
+    "seagm-swoft/stdlib": "~2.0.0"
   },
   "autoload": {
     "classmap": [
